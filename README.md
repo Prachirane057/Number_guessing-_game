@@ -2,7 +2,7 @@
 
 This is a simple python-based guessing game.
 
-The program generates a random number between 1 and 100. and The user has to guess it .
+The program generates a random number between 1 and 100 and The user has to guess it .
 
 **how it works :**
 
